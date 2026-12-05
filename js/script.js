@@ -52,3 +52,15 @@ window.onscroll = () => {
     
 
 }
+
+// contact form: open the visitor's email app with the message filled in
+const contactForm = document.querySelector('#contact-form');
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const f = contactForm.elements;
+        const body = `${f.message.value}\n\n${f.name.value}\n${f.email.value}\n${f.phone.value}`;
+        window.location.href = 'mailto:ekwalumbe@gmail.com?subject=' +
+            encodeURIComponent(f.subject.value) + '&body=' + encodeURIComponent(body);
+    });
+}

@@ -82,7 +82,7 @@ section {
     display: flex;
     align-items: center;
     padding: 0 9%;
-    background: url('/Users/Manu/OneDrive/Desktop/Development/Portfolio/images/home.jpg') no-repeat;
+    background: url('../images/home.jpg') no-repeat;
     background-size: cover;
     background-position: center;
 }
@@ -843,4 +843,21 @@ section:nth-child(odd) .animate.scroll,
         width: 0;
     }
 
+}
+/* skill tags (replaces percentage bars) */
+.skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem 0;
+}
+.skill-list li {
+    font-size: 1.6rem;
+    padding: .6rem 1.4rem;
+    border: .2rem solid var(--main-color);
+    border-radius: 4rem;
+}
+.education-content .content h3 a {
+    color: var(--main-color);
 }
